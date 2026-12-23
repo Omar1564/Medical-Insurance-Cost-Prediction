@@ -1,4 +1,3 @@
-# Medical-Insurance-Cost-Prediction
 # Medical Insurance Cost Prediction
 
 Predicting medical insurance charges with linear regression in Python.
