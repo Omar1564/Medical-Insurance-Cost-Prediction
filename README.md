@@ -22,6 +22,16 @@ Predicting medical insurance charges with linear regression in Python.
 ## Key insight
 Smoking has a large effect on charges, and it is much stronger for people with a BMI of 30 or higher.
 
+## Visualizations
+### Charges by smoking status
+![Charges by smoking status](images/1_smoker_vs_charges.png)
+
+### BMI vs charges
+![BMI vs charges](images/2_bmi_vs_charges.png)
+
+### Actual vs predicted charges
+![Actual vs predicted charges](images/3_actual_vs_predicted.png)
+
 ## How to run
 ```bash
 pip install pandas seaborn matplotlib scikit-learn jupyter
@@ -31,3 +41,4 @@ Place `insurance.csv` in `/content/` (Google Colab), or change the path in the n
 
 ## Author
 Omar Elzawawy ([GitHub](https://github.com/Omar1564))
+
