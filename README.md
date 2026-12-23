@@ -24,13 +24,13 @@ Smoking has a large effect on charges, and it is much stronger for people with a
 
 ## Visualizations
 ### Charges by smoking status
-![Charges by smoking status](images/1_smoker_vs_charges.png)
+![Charges by smoking status](1_smoker_vs_charges.png)
 
 ### BMI vs charges
-![BMI vs charges](images/2_bmi_vs_charges.png)
+![BMI vs charges](2_bmi_vs_charges.png)
 
 ### Actual vs predicted charges
-![Actual vs predicted charges](images/3_actual_vs_predicted.png)
+![Actual vs predicted charges](3_actual_vs_predicted.png)
 
 ## How to run
 ```bash
